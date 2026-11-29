@@ -1,7 +1,7 @@
 {
-    "versionCode":  1014,
-    "versionName":  "1.3.5",
-    "changelog":  "1. 修复「隐藏已读」不生效：新增 Builder.build() 主通道、P2P 实时已读过滤与 HTTP/TTNet 多层兜底，开关实时生效；2. 合养精灵助手进阶升级：支持 12+ 种喂食食物自选、精灵黑名单双端同步与免费喂养 4 小时实时倒计时自动续喂；3. 全新 NKdy 管理器与灵动胶囊 HUD：沉浸式极光欢迎页、120Hz 物理动效、日志页 4 页滑动胶囊与抖音顶部液态玻璃灵动胶囊",
-    "url":  "https://github.com/NyxKy-N/NKdy-Release/releases/latest/download/nkdy-1.3.5.apk",
-    "sha256":  "18787b9c88a861059fe6f930052efd98f395cb2f6bb3ab485ae7e24c7bb0d2d2"
+    "versionCode":  1015,
+    "versionName":  "1.4.0",
+    "changelog":  "1. 新增统一主题中心：内置 10 套一键风格预设（含「纯黑紫韵」）与分页面自由配色；2. 新增全局「纯黑 AMOLED 底色」开关，纯黑背景搭配高对比纯白文字与主题色按钮；3. 全面适配抖音二级弹窗、分享弹层、评论区、强制浅色底部菜单与小白条区域无缝主题填色",
+    "url":  "https://github.com/NyxKy-N/NKdy-Release/releases/latest/download/nkdy-1.4.0.apk",
+    "sha256":  "40d0e6890e8937b02c5d50abc8be99c3a7e33be8f4915a40d75c2101fb8b0822"
 }
