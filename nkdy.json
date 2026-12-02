@@ -1,7 +1,7 @@
 {
-    "versionCode":  1015,
-    "versionName":  "1.4.0",
-    "changelog":  "1. 新增统一主题中心：内置 10 套一键风格预设（含「纯黑紫韵」）与分页面自由配色；2. 新增全局「纯黑 AMOLED 底色」开关，纯黑背景搭配高对比纯白文字与主题色按钮；3. 全面适配抖音二级弹窗、分享弹层、评论区、强制浅色底部菜单与小白条区域无缝主题填色",
-    "url":  "https://github.com/NyxKy-N/NKdy-Release/releases/latest/download/nkdy-1.4.0.apk",
-    "sha256":  "40d0e6890e8937b02c5d50abc8be99c3a7e33be8f4915a40d75c2101fb8b0822"
+    "versionCode":  1016,
+    "versionName":  "1.4.7",
+    "changelog":  "1. 修复合养精灵自动领火星失效问题，适配抖音 41.x 成就任务新参数、多级嵌套奖励及 proto3 响应格式；2. 加固自动续火花防重复发送机制，持久化宿主已发记录、延长回调超时并拦截超时重发风暴，修复跨零点与默认会话重复发风险；3. 优化拉取好友列表速度与稳定性，新增本地缓存快路径、4 线程并行补全昵称头像并提升拉取上限至 120，保留有效昵称不回退；4. 修复抖音 41.x 隐身访问与隐藏浏览在 Retrofit RequestBuilder 下的漏拦截问题，修复配置刷新缓存延迟与侧边栏默认状态偏差",
+    "url":  "https://github.com/NyxKy-N/NKdy-Release/releases/latest/download/nkdy-1.4.7.apk",
+    "sha256":  "d079243f81f349afbc5f7a61dd3d94fe87a497e484fc5440ceaa9aa8a17090ff"
 }
